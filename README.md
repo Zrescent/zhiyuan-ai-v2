@@ -20,3 +20,5 @@ v0.5 对比及游戏含模拟数据，位次曲线含插值，OCR 专业明细�
 ## 原仓库组件
 
 modules/rank-visualizer 和 modules/salary-game 直接取自 Zrescent/zhiyuan-ai 的 develop 提交 bb5ed28。修改后执行 node build-tools.mjs，重新生成手机网页并同步 Android 资源。运行时无需访问 GitHub。薪资为个人投稿，部分单位经折算，不代表行业均值。
+
+专业组纯净度使用 bb5ed28 的 modules/group-purity 原版组件、算法和数据。首页或找大学进入，未匹配专业在导入意愿时默认按排斥处理，可在面板切换。静态站点只发布 mobile/www，不含 AI 与论坛后端。

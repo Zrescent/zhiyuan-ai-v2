@@ -144,6 +144,7 @@
       const n = readPlans().length;
       page.innerHTML = steps(2)+`<div class="hn desk">
         <div class="tools3">
+          <a id="purity" href="tools/index.html?purity"><b>◎</b>专业组纯净度<small>查看调剂风险</small></a>
           <a id="compare05" href="explore/compare/index.html"><b>⇄</b>院校对比<small>模拟 · 最多4项</small></a>
           <button data-rank><b>∿</b>一分一段<small>曲线与原表</small></button>
           <a id="game05" href="tools/index.html"><b>¥</b>猜薪资<small>投稿挑战</small></a>

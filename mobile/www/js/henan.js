@@ -65,7 +65,7 @@
  const field=(name,title,type='text')=>'<input aria-label="'+title+'" data-field="'+name+'" type="'+type+'" placeholder="'+title+'" value="'+safe(s[name])+'">'
  const pick=s.picks.map(n=>rows.find(r=>r[0]===n)).filter(Boolean)
  const stars=read('hn.stars',[])
- el.innerHTML='<div class="hero compact"><h2>河南查组与对比</h2><a href="explore/index.html#/schools">模拟院校库</a><a href="explore/index.html#/majors">专业库</a><button data-rank>一分一段表</button>'+
+ el.innerHTML='<div class="hero compact"><h2>河南查组与对比</h2><a href="tools/index.html?purity&henan">专业组纯净度</a><a href="explore/index.html#/schools">模拟院校库</a><a href="explore/index.html#/majors">专业库</a><button data-rank>一分一段表</button>'+
  (profile?safe(profile.year+' '+profile.category+' · 位次 '+(profile.rank||'未填')+' · '+profile.subjects.join('/')):'未关联河南本科批档案，可直接查表')+
  '<div><a href="#/profile">修改档案</a><a href="#/intent">意愿分析</a><a href="#/cases">岗位与薪资</a></div></div>'+
  (stars.length?'关注岗位 · '+safe(stars.join('、')):'')+

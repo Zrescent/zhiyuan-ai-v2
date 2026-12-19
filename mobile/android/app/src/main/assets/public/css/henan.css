@@ -94,7 +94,7 @@
 .intent .choice input[type=checkbox]{flex:none;width:18px;height:18px}
 .intent .more-intent{display:block;background:#e5edff;border-radius:14px;color:#1945ae;padding:14px;text-decoration:none;font-weight:600}
 .intent .more-intent small{font-weight:400;color:#435b81}
-.desk .tools3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.desk .tools3{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:12px}
 .desk .tools3>*{display:block;text-align:center;background:white;color:#163456;font-weight:bold;padding:12px 0;margin:0;border:1px solid #dce5f1;border-radius:14px}
 .tools3 b{font:700 24px/36px system-ui;color:#2456c9;background:#edf3ff;margin:0 auto 6px;width:36px;border-radius:11px}
 .tools3 small{font-size:11px;font-weight:400;margin:2px 0}
