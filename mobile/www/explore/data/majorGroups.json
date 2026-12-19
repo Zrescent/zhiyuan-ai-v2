@@ -1,0 +1,82 @@
+[
+  {
+    "id": "MG01", "schoolId": "S0001", "name": "云海大学 · 物理类专业组 01", "year": 2026,
+    "subjectReq": ["物理"], "refRank": 12000, "refScore": 588,
+    "majors": [ { "majorId": "M001", "quota": 30 }, { "majorId": "M002", "quota": 20 } ],
+    "history": [
+      { "year": 2024, "refRank": 13200, "majors": [ { "majorId": "M001", "quota": 28 }, { "majorId": "M007", "quota": 18 } ] },
+      { "year": 2025, "refRank": 12600, "majors": [ { "majorId": "M001", "quota": 30 }, { "majorId": "M002", "quota": 16 } ] }
+    ],
+    "note": "2026 新增电子信息，机械类退出，组内专业集中度提升"
+  },
+  {
+    "id": "MG02", "schoolId": "S0001", "name": "云海大学 · 不限选科专业组 02", "year": 2026,
+    "subjectReq": [], "refRank": 16500, "refScore": 571,
+    "majors": [ { "majorId": "M005", "quota": 20 }, { "majorId": "M006", "quota": 25 }, { "majorId": "M011", "quota": 15 } ],
+    "history": [
+      { "year": 2024, "refRank": 17000, "majors": [ { "majorId": "M005", "quota": 22 }, { "majorId": "M006", "quota": 20 } ] },
+      { "year": 2025, "refRank": 16800, "majors": [ { "majorId": "M005", "quota": 20 }, { "majorId": "M006", "quota": 25 }, { "majorId": "M011", "quota": 12 } ] }
+    ],
+    "note": "组内专业跨度较大，纯净度取决于你是否都能接受"
+  },
+  {
+    "id": "MG03", "schoolId": "S0002", "name": "星沙理工 · 物理类专业组 01", "year": 2026,
+    "subjectReq": ["物理"], "refRank": 21000, "refScore": 556,
+    "majors": [ { "majorId": "M001", "quota": 40 }, { "majorId": "M007", "quota": 35 }, { "majorId": "M002", "quota": 25 } ],
+    "history": [
+      { "year": 2024, "refRank": 23000, "majors": [ { "majorId": "M001", "quota": 35 }, { "majorId": "M007", "quota": 40 } ] },
+      { "year": 2025, "refRank": 22000, "majors": [ { "majorId": "M001", "quota": 38 }, { "majorId": "M007", "quota": 36 }, { "majorId": "M002", "quota": 18 } ] }
+    ],
+    "note": "连续三年扩招，参考位次需谨慎使用"
+  },
+  {
+    "id": "MG04", "schoolId": "S0003", "name": "南岭师范 · 历史类专业组 01", "year": 2026,
+    "subjectReq": [], "refRank": 19000, "refScore": 563,
+    "majors": [ { "majorId": "M005", "quota": 25 }, { "majorId": "M008", "quota": 22 }, { "majorId": "M004", "quota": 18 } ],
+    "history": [
+      { "year": 2024, "refRank": 19500, "majors": [ { "majorId": "M005", "quota": 28 }, { "majorId": "M008", "quota": 20 } ] },
+      { "year": 2025, "refRank": 19200, "majors": [ { "majorId": "M005", "quota": 26 }, { "majorId": "M008", "quota": 22 }, { "majorId": "M004", "quota": 12 } ] }
+    ],
+    "note": "法学为 2025 年新增，组内方向趋于多元"
+  },
+  {
+    "id": "MG05", "schoolId": "S0004", "name": "北辰工业 · 物理类专业组 01", "year": 2026,
+    "subjectReq": ["物理"], "refRank": 8000, "refScore": 612,
+    "majors": [ { "majorId": "M002", "quota": 18 }, { "majorId": "M001", "quota": 20 }, { "majorId": "M007", "quota": 22 } ],
+    "history": [
+      { "year": 2024, "refRank": 8600, "majors": [ { "majorId": "M002", "quota": 16 }, { "majorId": "M001", "quota": 20 } ] },
+      { "year": 2025, "refRank": 8300, "majors": [ { "majorId": "M002", "quota": 18 }, { "majorId": "M001", "quota": 20 }, { "majorId": "M007", "quota": 18 } ] }
+    ],
+    "note": "理工方向集中，适合专业优先型考生"
+  },
+  {
+    "id": "MG06", "schoolId": "S0006", "name": "青岚大学 · 物理类专业组 01", "year": 2026,
+    "subjectReq": ["物理", "化学"], "refRank": 15000, "refScore": 580,
+    "majors": [ { "majorId": "M003", "quota": 15 }, { "majorId": "M012", "quota": 20 }, { "majorId": "M001", "quota": 25 } ],
+    "history": [
+      { "year": 2024, "refRank": 15200, "majors": [ { "majorId": "M003", "quota": 14 }, { "majorId": "M012", "quota": 18 } ] },
+      { "year": 2025, "refRank": 15100, "majors": [ { "majorId": "M003", "quota": 15 }, { "majorId": "M012", "quota": 20 } ] }
+    ],
+    "note": "2026 新增计算机类，医学与理科组合，选科要求高"
+  },
+  {
+    "id": "MG07", "schoolId": "S0007", "name": "海州科技 · 物理类专业组 01", "year": 2026,
+    "subjectReq": ["物理"], "refRank": 26000, "refScore": 542,
+    "majors": [ { "majorId": "M010", "quota": 60 }, { "majorId": "M002", "quota": 30 } ],
+    "history": [
+      { "year": 2024, "refRank": 24000, "majors": [ { "majorId": "M010", "quota": 70 }, { "majorId": "M002", "quota": 20 } ] },
+      { "year": 2025, "refRank": 25000, "majors": [ { "majorId": "M010", "quota": 65 }, { "majorId": "M002", "quota": 25 } ] }
+    ],
+    "note": "土木类连续缩招，组内结构正在变化"
+  },
+  {
+    "id": "MG08", "schoolId": "S0008", "name": "西山文理 · 历史类专业组 01", "year": 2026,
+    "subjectReq": [], "refRank": 30000, "refScore": 530,
+    "majors": [ { "majorId": "M004", "quota": 28 }, { "majorId": "M011", "quota": 24 }, { "majorId": "M005", "quota": 20 } ],
+    "history": [
+      { "year": 2024, "refRank": 29500, "majors": [ { "majorId": "M004", "quota": 26 }, { "majorId": "M011", "quota": 26 } ] },
+      { "year": 2025, "refRank": 29800, "majors": [ { "majorId": "M004", "quota": 28 }, { "majorId": "M011", "quota": 26 }, { "majorId": "M005", "quota": 18 } ] }
+    ],
+    "note": "民办本科，学费因素需纳入考虑"
+  }
+]

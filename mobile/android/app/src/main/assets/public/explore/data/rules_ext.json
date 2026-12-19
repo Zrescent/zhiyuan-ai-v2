@@ -1,0 +1,47 @@
+{
+  "version": "test-0.1",
+  "disclaimer": "以下权重、阈值与文案均为演示用虚构参数，可解释但不代表真实录取标准。",
+  "sortModes": [
+    { "key": "school", "label": "院校优先", "hint": "先看学校层次与名气，再看专业匹配", "weights": { "school": 0.55, "major": 0.20, "salary": 0.10, "risk": 0.15 } },
+    { "key": "major", "label": "专业优先", "hint": "先看专业组纯净度与兴趣匹配", "weights": { "school": 0.15, "major": 0.60, "salary": 0.15, "risk": 0.10 } },
+    { "key": "balanced", "label": "均衡", "hint": "院校、专业、薪资、风险综合平衡", "weights": { "school": 0.30, "major": 0.30, "salary": 0.25, "risk": 0.15 } },
+    { "key": "risk", "label": "风险敏感", "hint": "优先降低滑档与专业调剂风险", "weights": { "school": 0.10, "major": 0.20, "salary": 0.10, "risk": 0.60 } }
+  ],
+  "purity": {
+    "defaultMajorLike": 40,
+    "hitKeywordBonus": 45,
+    "relatedCareerBonus": 20,
+    "maxScore": 100,
+    "formula": "组内匹配度 = Σ(专业喜好分 × 招生人数) / Σ招生人数；喜好分 = 基础分 + 意向关键词命中 + 关联职业命中",
+    "highThreshold": 75,
+    "lowThreshold": 50
+  },
+  "radar": {
+    "quotaChangeThreshold": 0.3,
+    "rankChangeThreshold": 1500,
+    "labels": { "quotaUp": "扩招", "quotaDown": "缩招", "rankUp": "位次前移", "rankDown": "位次后移" }
+  },
+  "summaryTemplates": {
+    "dormHigh": "宿舍评价较高（{score}/5）",
+    "dormLow": "宿舍评价偏低（{score}/5）",
+    "canteenHigh": "食堂口碑不错（{score}/5）",
+    "canteenLow": "食堂评价一般（{score}/5）",
+    "pressureHigh": "课程压力偏大（{score}/5）",
+    "pressureLow": "课程节奏相对舒适（{score}/5）",
+    "regretHigh": "后悔率为 {regret}%，高于演示阈值 25%",
+    "regretLow": "后悔率为 {regret}%，低于演示阈值 25%",
+    "rechooseHigh": "重新选择意愿 {rechoose}%，满意度较高",
+    "rechooseLow": "重新选择意愿 {rechoose}%，值得进一步了解原因"
+  },
+  "opportunityCost": [
+    { "key": "city", "label": "城市机会" },
+    { "key": "salary", "label": "薪资中位数" },
+    { "key": "major", "label": "专业匹配" },
+    { "key": "stability", "label": "稳定性" }
+  ],
+  "gameInsightTags": [
+    { "tag": "salary", "label": "薪资敏感", "hint": "你在猜薪资时更关注收入数字" },
+    { "tag": "stability", "label": "稳定偏好", "hint": "你对低波动职业判断更准确" },
+    { "tag": "risk", "label": "风险意识", "hint": "你注意到薪资分布而非平均值" }
+  ]
+}

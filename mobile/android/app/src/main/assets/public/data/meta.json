@@ -1,0 +1,18 @@
+{
+  "datasetId": "gkzy-test-2026",
+  "name": "高考志愿填报本地测试数据",
+  "version": "test-0.1.0",
+  "generatedAt": "2026-12-19",
+  "source": "FICTIONAL_TEST_DATA",
+  "disclaimer": "本数据集全部为虚构测试数据。院校名称、院校代码、招生计划、录取分数与位次均为演示用虚构内容，不是官方数据，不代表真实录取情况，不得用于真实志愿填报决策。",
+  "files": {
+    "schools.json": "院校基础信息（院校库）",
+    "majors.json": "专业目录（专业库）",
+    "plans.json": "年度招生计划",
+    "admissions.json": "历年录取数据",
+    "rules.json": "可解释匹配规则参数（阈值/权重/理由模板）",
+    "profile.schema.json": "考生档案字段结构",
+    "plan.schema.json": "志愿方案字段结构",
+    "README.md": "目录与替换说明"
+  }
+}

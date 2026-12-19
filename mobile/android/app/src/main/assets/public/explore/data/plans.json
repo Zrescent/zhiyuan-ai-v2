@@ -1,0 +1,20 @@
+[
+  { "id": "P0001", "year": 2026, "schoolId": "S0001", "majorId": "M001", "province": "江苏省", "category": "物理类", "batch": "本科批", "quota": 30, "subjectReq": ["物理"],       "note": "虚构招生计划" },
+  { "id": "P0002", "year": 2026, "schoolId": "S0001", "majorId": "M005", "province": "江苏省", "category": "物理类", "batch": "本科批", "quota": 20, "subjectReq": [],             "note": "虚构招生计划" },
+  { "id": "P0003", "year": 2026, "schoolId": "S0002", "majorId": "M001", "province": "江苏省", "category": "物理类", "batch": "本科批", "quota": 40, "subjectReq": ["物理"],       "note": "虚构招生计划" },
+  { "id": "P0004", "year": 2026, "schoolId": "S0002", "majorId": "M007", "province": "江苏省", "category": "物理类", "batch": "本科批", "quota": 35, "subjectReq": ["物理"],       "note": "虚构招生计划" },
+  { "id": "P0005", "year": 2026, "schoolId": "S0003", "majorId": "M005", "province": "江苏省", "category": "历史类", "batch": "本科批", "quota": 25, "subjectReq": [],             "note": "虚构招生计划" },
+  { "id": "P0006", "year": 2026, "schoolId": "S0003", "majorId": "M008", "province": "江苏省", "category": "物理类", "batch": "本科批", "quota": 22, "subjectReq": [],             "note": "虚构招生计划" },
+  { "id": "P0007", "year": 2026, "schoolId": "S0004", "majorId": "M002", "province": "江苏省", "category": "物理类", "batch": "本科批", "quota": 18, "subjectReq": ["物理"],       "note": "虚构招生计划" },
+  { "id": "P0008", "year": 2026, "schoolId": "S0004", "majorId": "M001", "province": "江苏省", "category": "物理类", "batch": "本科批", "quota": 20, "subjectReq": ["物理"],       "note": "虚构招生计划" },
+  { "id": "P0009", "year": 2026, "schoolId": "S0005", "majorId": "M006", "province": "江苏省", "category": "物理类", "batch": "本科批", "quota": 50, "subjectReq": [],             "note": "虚构招生计划" },
+  { "id": "P0010", "year": 2026, "schoolId": "S0005", "majorId": "M011", "province": "江苏省", "category": "历史类", "batch": "本科批", "quota": 45, "subjectReq": [],             "note": "虚构招生计划" },
+  { "id": "P0011", "year": 2026, "schoolId": "S0006", "majorId": "M009", "province": "江苏省", "category": "物理类", "batch": "本科批", "quota": 26, "subjectReq": [],             "note": "虚构招生计划" },
+  { "id": "P0012", "year": 2026, "schoolId": "S0006", "majorId": "M003", "province": "江苏省", "category": "物理类", "batch": "本科批", "quota": 15, "subjectReq": ["物理", "化学"], "note": "虚构招生计划" },
+  { "id": "P0013", "year": 2026, "schoolId": "S0007", "majorId": "M010", "province": "江苏省", "category": "物理类", "batch": "本科批", "quota": 60, "subjectReq": ["物理"],       "note": "虚构招生计划" },
+  { "id": "P0014", "year": 2026, "schoolId": "S0007", "majorId": "M002", "province": "江苏省", "category": "物理类", "batch": "本科批", "quota": 30, "subjectReq": ["物理"],       "note": "虚构招生计划" },
+  { "id": "P0015", "year": 2026, "schoolId": "S0008", "majorId": "M004", "province": "江苏省", "category": "历史类", "batch": "本科批", "quota": 28, "subjectReq": [],             "note": "虚构招生计划" },
+  { "id": "P0016", "year": 2026, "schoolId": "S0008", "majorId": "M012", "province": "江苏省", "category": "物理类", "batch": "本科批", "quota": 24, "subjectReq": ["物理", "化学"], "note": "虚构招生计划" },
+  { "id": "P0017", "year": 2026, "schoolId": "S0001", "majorId": "M001", "province": "浙江省", "category": "物理类", "batch": "本科批", "quota": 25, "subjectReq": ["物理"],       "note": "虚构招生计划-跨省演示" },
+  { "id": "P0018", "year": 2026, "schoolId": "S0003", "majorId": "M005", "province": "广东省", "category": "历史类", "batch": "本科批", "quota": 20, "subjectReq": [],             "note": "虚构招生计划-跨省演示" }
+]

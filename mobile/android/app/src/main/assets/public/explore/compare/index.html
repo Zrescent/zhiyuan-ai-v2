@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>院校与专业对比 · 知愿</title>
+  <link rel="stylesheet" href="css/compare.css" />
+</head>
+<body><div style="max-width:520px;margin:auto;padding:10px;color:#8a5425;background:#fff8ea;font-size:13px"><a href="../index.html#/schools">← 添加院校</a>　<a href="../../index.html#/home">返回工作台</a>　模拟资料</div>
+  <header class="topbar" id="topbar">
+    <button type="button" class="back-btn" id="btn-back" aria-label="返回">‹ 返回</button>
+    <h1>院校与专业对比</h1>
+  </header>
+
+  <main class="page" id="page">
+    <div class="loading" id="loading">正在加载本地演示数据…</div>
+  </main>
+
+  <!-- 底部固定悬浮对比栏 -->
+  <div class="compare-bar" id="compare-bar" hidden>
+    <div class="compare-bar-head">
+      <span class="compare-count" id="compare-count">已选 0/4</span>
+      <button type="button" class="link-btn" id="btn-clear">清空</button>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="compare-bar-actions">
+      <button type="button" class="btn ghost" id="btn-view">查看已选</button>
+      <button type="button" class="btn primary" id="btn-start">开始对比</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 数据层：先内嵌降级，再脚本加载（fetch 优先，失败用内嵌） -->
+  <script src="data/embedded.js"></script>
+  <script src="js/bridge.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/model.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

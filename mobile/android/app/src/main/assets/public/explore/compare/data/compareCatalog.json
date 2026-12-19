@@ -1,0 +1,103 @@
+{
+  "version": "compare-1.0",
+  "disclaimer": "本文件全部内容为虚构演示数据（模拟数据 / 群体调查 / 个人经历标签均为示意），不代表任何真实院校或专业。位次、计划、薪资不构成录取结论或收入承诺。",
+  "credibilityLevels": ["官方统计", "群体调查", "个人经历", "模拟数据"],
+  "items": [
+    {
+      "id": "S0001", "type": "school", "name": "云海大学", "subtitle": "江苏省 · 南京市 · 公办综合类本科",
+      "values": {
+        "schoolLevel": "本科 · 综合类", "city": "江苏省 南京市", "lastRank": 9800, "thisYearPlan": 1620,
+        "planChange": "+2.5%（较上年扩招 40 人）", "groupMatch": "82%（组内专业集中在计算机/电子）",
+        "tuition": "5800 元/年", "furtherStudy": "升学率 31%，考研氛围浓", "employment": "就业率 94%，去向以互联网/国企为主",
+        "salaryMedian": "13K/月（关联职业应届中位）", "mathRatio": "约 18%", "codingRatio": "约 24%",
+        "dorm": "4.2 / 5（四人间独立卫浴）", "commute": "4.5 / 5（新校区近地铁）",
+        "reviewSummary": "新校区设施好、理工科项目多，通勤稍不便", "rechoose": "76%"
+      },
+      "credibility": { "lastRank": "模拟数据", "thisYearPlan": "模拟数据", "salaryMedian": "群体调查", "dorm": "群体调查", "reviewSummary": "个人经历" }
+    },
+    {
+      "id": "S0004", "type": "school", "name": "北辰工业大学", "subtitle": "北京市 · 公办理工类本科",
+      "values": {
+        "schoolLevel": "本科 · 理工类", "city": "北京市", "lastRank": 6400, "thisYearPlan": 1480,
+        "planChange": "-1.2%（较上年缩招 18 人）", "groupMatch": "71%（含机械等跨度较大专业）",
+        "tuition": "6800 元/年", "furtherStudy": "升学率 38%，深造比例高", "employment": "就业率 96%，去向以航天/制造/IT 为主",
+        "salaryMedian": "15K/月（关联职业应届中位）", "mathRatio": "约 22%", "codingRatio": "约 20%",
+        "dorm": "3.8 / 5（条件中等，热水稳定）", "commute": "4.2 / 5（校区精致但面积小）",
+        "reviewSummary": "学术氛围浓、课程难度高、实验室条件好", "rechoose": "74%"
+      },
+      "credibility": { "lastRank": "模拟数据", "salaryMedian": "群体调查", "dorm": "群体调查", "reviewSummary": "个人经历" }
+    },
+    {
+      "id": "S0005", "type": "school", "name": "江城学院", "subtitle": "湖北省 · 武汉市 · 民办综合类本科",
+      "values": {
+        "schoolLevel": "本科 · 民办", "city": "湖北省 武汉市", "lastRank": 18800, "thisYearPlan": 2050,
+        "planChange": "+6.0%（较上年扩招 116 人）", "groupMatch": "58%（组内专业跨度大）",
+        "tuition": "26800 元/年", "furtherStudy": "升学率 12%，考研氛围一般", "employment": "就业率 88%，去向较分散",
+        "salaryMedian": "9K/月（关联职业应届中位）", "mathRatio": "约 12%", "codingRatio": "约 15%",
+        "dorm": "4.4 / 5（公寓式四人间）", "commute": "3.8 / 5（位置尚可）",
+        "reviewSummary": "住宿条件好、学费较高、学习氛围一般", "rechoose": "58%"
+      },
+      "credibility": { "lastRank": "模拟数据", "tuition": "模拟数据", "salaryMedian": "群体调查", "reviewSummary": "个人经历" }
+    },
+    {
+      "id": "S0006", "type": "school", "name": "青岚大学", "subtitle": "浙江省 · 杭州市 · 公办综合类本科",
+      "values": {
+        "schoolLevel": "本科 · 综合类", "city": "浙江省 杭州市", "lastRank": 11200, "thisYearPlan": 1710,
+        "planChange": "+0.8%（较上年扩招 14 人）", "groupMatch": "79%（医学/理工为主）",
+        "tuition": "6200 元/年", "furtherStudy": "升学率 35%，医学方向突出", "employment": "就业率 93%，本地实习机会多",
+        "salaryMedian": "12K/月（关联职业应届中位）", "mathRatio": "约 20%", "codingRatio": "约 18%",
+        "dorm": "4.1 / 5（条件良好）", "commute": "4.3 / 5（城市资源好）",
+        "reviewSummary": "城市资源好、学习氛围浓、生活成本偏高", "rechoose": "79%"
+      },
+      "credibility": { "lastRank": "模拟数据", "salaryMedian": "群体调查", "dorm": "群体调查", "reviewSummary": "个人经历" }
+    },
+    {
+      "id": "M001", "type": "major", "name": "计算机类", "subtitle": "工学 · 专业代码 0809 · 选科 物理",
+      "values": {
+        "schoolLevel": "本科专业 · 工学", "city": "依报考院校而定", "lastRank": "随院校/专业组变化", "thisYearPlan": "随院校公布",
+        "planChange": "需以当年招生章程为准", "groupMatch": "88%（意向关键词命中，组内集中度高）",
+        "tuition": "随院校（公办约 5-7K/年）", "furtherStudy": "深造比例较高，保研竞争激烈", "employment": "就业面宽，竞争最激烈",
+        "salaryMedian": "13K/月（应届中位，算法方向更高）", "mathRatio": "约 24%", "codingRatio": "约 38%",
+        "dorm": "依报考院校而定", "commute": "依报考院校而定",
+        "reviewSummary": "课程项目多、就业面宽、需持续自学", "rechoose": "无独立调查（按院校口径）"
+      },
+      "credibility": { "salaryMedian": "群体调查", "groupMatch": "模拟数据", "reviewSummary": "模拟数据" }
+    },
+    {
+      "id": "M003", "type": "major", "name": "临床医学", "subtitle": "医学 · 专业代码 1002 · 选科 物理+化学",
+      "values": {
+        "schoolLevel": "本科专业 · 医学", "city": "依报考院校而定", "lastRank": "随院校/专业组变化", "thisYearPlan": "随院校公布",
+        "planChange": "需以当年招生章程为准", "groupMatch": "63%（选科门槛高，需物化）",
+        "tuition": "随院校（公办约 6-8K/年）", "furtherStudy": "规培与执业资格必经，深造率高", "employment": "就业稳定，前期投入大",
+        "salaryMedian": "9K/月（应届中位，规培期更低）", "mathRatio": "约 6%", "codingRatio": "约 2%",
+        "dorm": "依报考院校而定", "commute": "依报考院校而定",
+        "reviewSummary": "记忆量大、周期长、责任重大", "rechoose": "无独立调查（按院校口径）"
+      },
+      "credibility": { "salaryMedian": "群体调查", "groupMatch": "模拟数据", "reviewSummary": "模拟数据" }
+    },
+    {
+      "id": "M006", "type": "major", "name": "会计学", "subtitle": "管理学 · 专业代码 1202 · 选科 不限",
+      "values": {
+        "schoolLevel": "本科专业 · 管理学", "city": "依报考院校而定", "lastRank": "随院校/专业组变化", "thisYearPlan": "随院校公布",
+        "planChange": "需以当年招生章程为准", "groupMatch": "70%（选科不限，报考面广）",
+        "tuition": "随院校（公办约 5-6K/年）", "furtherStudy": "考研方向明确，证书重要", "employment": "就业稳定，节奏规律",
+        "salaryMedian": "8K/月（应届中位）", "mathRatio": "约 10%", "codingRatio": "约 4%",
+        "dorm": "依报考院校而定", "commute": "依报考院校而定",
+        "reviewSummary": "证书重要、工作规律、上升依赖经验", "rechoose": "无独立调查（按院校口径）"
+      },
+      "credibility": { "salaryMedian": "群体调查", "groupMatch": "模拟数据", "reviewSummary": "模拟数据" }
+    },
+    {
+      "id": "M010", "type": "major", "name": "土木类", "subtitle": "工学 · 专业代码 0810 · 选科 物理",
+      "values": {
+        "schoolLevel": "本科专业 · 工学", "city": "依报考院校而定", "lastRank": "随院校/专业组变化", "thisYearPlan": "随院校公布",
+        "planChange": "需以当年招生章程为准", "groupMatch": "66%（选科物理，组内集中度中等）",
+        "tuition": "随院校（公办约 5-7K/年）", "furtherStudy": "深造可选，工程实践重要", "employment": "项目制工作，行业处于调整期",
+        "salaryMedian": "8K/月（应届中位）", "mathRatio": "约 26%", "codingRatio": "约 6%",
+        "dorm": "依报考院校而定", "commute": "依报考院校而定",
+        "reviewSummary": "力学课程偏难、现场辛苦、行业调整中", "rechoose": "无独立调查（按院校口径）"
+      },
+      "credibility": { "salaryMedian": "群体调查", "groupMatch": "模拟数据", "reviewSummary": "模拟数据" }
+    }
+  ]
+}

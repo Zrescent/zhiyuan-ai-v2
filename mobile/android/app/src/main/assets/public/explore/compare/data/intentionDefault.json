@@ -1,0 +1,15 @@
+{
+  "version": "compare-1.0",
+  "disclaimer": "默认重点维度为演示配置，用于无意愿档案时的兜底，不代表任何官方结论。",
+  "note": "weightKey 与 dimensions.json 保持一致。权重阈值 60 与主应用『只看我在意指标』一致。当本地意愿档案存在时，取其 weights；否则用 defaultWeights。",
+  "weightThreshold": 60,
+  "defaultWeights": {
+    "city": 70,
+    "school": 75,
+    "major": 80,
+    "salary": 65,
+    "stability": 55,
+    "cost": 50
+  },
+  "defaultFocusDimensions": ["schoolLevel", "city", "groupMatch", "tuition", "salaryMedian", "planChange"]
+}

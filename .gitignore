@@ -1,0 +1,14 @@
+node_modules/
+dist/
+private/
+.env*
+*.p12
+*.keystore
+*.jks
+*.apk
+*.sqlite*
+*.db
+local.properties
+.gradle/
+build/
+__pycache__/

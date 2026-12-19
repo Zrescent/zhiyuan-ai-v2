@@ -1,0 +1,23 @@
+{
+  "version": "compare-1.0",
+  "disclaimer": "全部维度定义与取值均为虚构演示数据，不构成录取结论或承诺。",
+  "note": "dimension.key 与 compareCatalog.json 中 items[].values 的键一一对应；weightKey 指向学生意愿档案中的权重键，用于『只看我在意的指标』筛选。",
+  "dimensions": [
+    { "key": "schoolLevel", "label": "院校层次", "weightKey": "school",   "defaultFocus": true,  "higherBetter": null },
+    { "key": "city",         "label": "所在城市", "weightKey": "city",     "defaultFocus": true,  "higherBetter": null },
+    { "key": "lastRank",     "label": "去年最低位次", "weightKey": "school", "defaultFocus": false, "higherBetter": false },
+    { "key": "thisYearPlan", "label": "今年招生计划", "weightKey": "school", "defaultFocus": false, "higherBetter": null },
+    { "key": "planChange",   "label": "招生变化",   "weightKey": "school",   "defaultFocus": true,  "higherBetter": null },
+    { "key": "groupMatch",   "label": "专业组匹配度", "weightKey": "major",  "defaultFocus": true,  "higherBetter": true },
+    { "key": "tuition",      "label": "学费",       "weightKey": "cost",     "defaultFocus": true,  "higherBetter": false },
+    { "key": "furtherStudy", "label": "升学情况",   "weightKey": "stability", "defaultFocus": false, "higherBetter": null },
+    { "key": "employment",   "label": "就业情况",   "weightKey": "salary",  "defaultFocus": false, "higherBetter": null },
+    { "key": "salaryMedian", "label": "薪资中位数", "weightKey": "salary",  "defaultFocus": true,  "higherBetter": true },
+    { "key": "mathRatio",    "label": "数学课程占比", "weightKey": "major",  "defaultFocus": false, "higherBetter": null },
+    { "key": "codingRatio",  "label": "编程课程占比", "weightKey": "major",  "defaultFocus": false, "higherBetter": null },
+    { "key": "dorm",         "label": "宿舍条件",   "weightKey": "stability", "defaultFocus": false, "higherBetter": true },
+    { "key": "commute",      "label": "校区通勤",   "weightKey": "city",    "defaultFocus": false, "higherBetter": true },
+    { "key": "reviewSummary","label": "在校生评价摘要", "weightKey": "stability", "defaultFocus": false, "higherBetter": null },
+    { "key": "rechoose",     "label": "重新选择意愿", "weightKey": "stability", "defaultFocus": false, "higherBetter": true }
+  ]
+}

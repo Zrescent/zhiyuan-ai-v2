@@ -1,0 +1,14 @@
+[
+  { "id": "M001", "code": "0809",  "name": "计算机类",     "discipline": "工学",   "subjectReq": ["物理"],       "note": "虚构测试数据" },
+  { "id": "M002", "code": "0807",  "name": "电子信息类",   "discipline": "工学",   "subjectReq": ["物理"],       "note": "虚构测试数据" },
+  { "id": "M003", "code": "1002",  "name": "临床医学",     "discipline": "医学",   "subjectReq": ["物理", "化学"], "note": "虚构测试数据" },
+  { "id": "M004", "code": "0301",  "name": "法学",         "discipline": "法学",   "subjectReq": [],             "note": "虚构测试数据" },
+  { "id": "M005", "code": "0501",  "name": "汉语言文学",   "discipline": "文学",   "subjectReq": [],             "note": "虚构测试数据" },
+  { "id": "M006", "code": "1202",  "name": "会计学",       "discipline": "管理学", "subjectReq": [],             "note": "虚构测试数据" },
+  { "id": "M007", "code": "0802",  "name": "机械类",       "discipline": "工学",   "subjectReq": ["物理"],       "note": "虚构测试数据" },
+  { "id": "M008", "code": "0401",  "name": "教育学类",     "discipline": "教育学", "subjectReq": [],             "note": "虚构测试数据" },
+  { "id": "M009", "code": "0203",  "name": "金融学类",     "discipline": "经济学", "subjectReq": [],             "note": "虚构测试数据" },
+  { "id": "M010", "code": "0810",  "name": "土木类",       "discipline": "工学",   "subjectReq": ["物理"],       "note": "虚构测试数据" },
+  { "id": "M011", "code": "0502",  "name": "英语",         "discipline": "文学",   "subjectReq": [],             "note": "虚构测试数据" },
+  { "id": "M012", "code": "0710",  "name": "生物科学类",   "discipline": "理学",   "subjectReq": ["物理", "化学"], "note": "虚构测试数据" }
+]

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>志愿填报助手</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- 全局可拖动「院校对比」悬浮按钮（独立增量模块，不改原样式） -->
+  <link rel="stylesheet" href="css/compare-fab.css" />
+</head>
+<body>
+  <script src="js/link.js"></script>
+  <div class="zy-return"><a id="to-main" href="../index.html#/home">← 知愿工作台</a><span>模拟资料 · 规则体验</span></div>
+  <style>.zy-return{max-width:520px;margin:auto;display:flex;justify-content:space-between;padding:10px 15px;color:#815021;background:#fff8ea;font-size:13px}.zy-return a{color:#214fc5;text-decoration:none}#page{padding-bottom:210px;overflow-wrap:anywhere}</style>
+  <script>if(location.search.includes('source=intent')){const a=document.getElementById('to-main');a.href='../index.html#/intent';a.textContent='← 返回意愿草稿'}</script>
+  <div id="app">
+    <header class="topbar" id="topbar"></header>
+    <main class="page" id="page"></main>
+
+    <!-- v0.3 增量：六页签框架（保留原有 hash 路由与页面） -->
+    <nav class="tabbar" id="tabbar">
+      <button class="tab" data-route="#/home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v9h6v-6h2v6h6v-9h3L12 3Z"/></svg>
+        <span>首页</span>
+      </button>
+      <button class="tab" data-route="#/schools">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3ZM5 13.2V17c0 2 3.1 3.5 7 3.5s7-1.5 7-3.5v-3.8l-7 3.8-7-3.8Z"/></svg>
+        <span>院校</span>
+      </button>
+      <button class="tab" data-route="#/majors">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v2H4V5Zm0 5h16v2H4v-2Zm0 5h10v2H4v-2Zm0 5h7v2H4v-2Zm12-3 5 5-2 2-5-5 2-2Zm2-2 2 2-2 2-2-2 2-2Z"/></svg>
+        <span>专业</span>
+      </button>
+      <button class="tab" data-route="#/career">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6h-4V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2Zm-6 0h-4V4h4v2Zm6 13H4V8h16v11Z"/></svg>
+        <span>职业</span>
+      </button>
+      <button class="tab" data-route="#/community">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 16c-1.5 0-2.9-.4-4.1-1.1L12 16l4.1 1.9A7 7 0 0 1 12 19Zm5.2-4.3-3.5-1.6.8-.4a2 2 0 0 0 0-3.4l2.7-1.2A7 7 0 0 1 17.2 14.7ZM12 7a3 3 0 1 1 0 6 3 3 0 0 1 0-6Z"/></svg>
+        <span>社区</span>
+      </button>
+      <button class="tab" data-route="#/mine">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-4 0-7 2-7 5v1h14v-1c0-3-3-5-7-5Z"/></svg>
+        <span>我的</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- v0.3 增量：浮动对比栏与全局 AI 助手入口 -->
+  <div id="compare-slot"></div>
+  <button type="button" id="ai-fab" data-action="f-fab" aria-label="AI 助手">AI</button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- 对比模块（独立）挂载：store 提供本地存储；app.js 等队友模块不改动 -->
+  <script src="compare/js/store.js"></script>
+  <!-- 全局可拖动悬浮按钮：依赖 store.js，需在其后、app.js 前加载 -->
+  <script src="js/compare-fab.js"></script>
+
+  <!-- 保留原有 engine.js，新增 data/ai/features 模块，app.js 最后加载 -->
+  <script src="js/engine.js"></script>
+  <script src="js/data.js"></script>
+  <!-- 捕获阶段接管详情页「加入对比」按钮，需在数据层就绪后、用户点击前注册 -->
+  <script src="js/compare-mount.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/features.js"></script>
+  <script src="js/features2.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

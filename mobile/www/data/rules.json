@@ -1,0 +1,54 @@
+{
+  "version": "test-0.1",
+  "notice": "以下阈值与权重均为演示用虚构参数，不是官方录取标准，仅用于展示可解释规则引擎与结果追溯。",
+  "disclaimer": "本结果基于虚构测试数据与演示规则生成，不代表真实录取可能性，不构成任何录取承诺。",
+  "referenceYears": 3,
+  "subjectPolicy": {
+    "matchMode": "required-subset",
+    "explain": "考生选科需包含该招生计划的全部必选科目；subjectReq 为空表示不限选科。"
+  },
+  "filters": {
+    "requireProvinceMatch": true,
+    "requireCategoryMatch": true,
+    "requireYearMatch": true,
+    "excludeByRegions": true,
+    "excludeByMajors": true,
+    "excludeByKeywords": true
+  },
+  "bandRules": [
+    {
+      "key": "chong", "label": "冲", "full": "冲一冲", "color": "#d92d20",
+      "ratioMin": 1.15, "ratioMax": null,
+      "explain": "考生位次约为该校近年参考位次的 {ratio} 倍，位次相对靠后，列为冲刺候选。"
+    },
+    {
+      "key": "wen", "label": "稳", "full": "稳一稳", "color": "#2563eb",
+      "ratioMin": 0.85, "ratioMax": 1.15,
+      "explain": "考生位次与该校近年参考位次接近（{ratio} 倍），列为稳妥候选。"
+    },
+    {
+      "key": "bao", "label": "保", "full": "保一保", "color": "#14804a",
+      "ratioMin": null, "ratioMax": 0.85,
+      "explain": "考生位次优于该校近年参考位次（{ratio} 倍），列为保底候选。"
+    }
+  ],
+  "reasonTemplates": {
+    "subjectMatch": "选科满足：该计划要求 {req}，考生已选 {have}。",
+    "provinceMatch": "省份一致：{value}。",
+    "categoryMatch": "科类一致：{value}。",
+    "yearMatch": "招生年份一致：{value} 年。",
+    "regionPreferred": "地区命中意向：{value}。",
+    "majorPreferred": "专业命中意向：{value}。",
+    "refBasis": "参考近 {years} 年录取位次（{ranks}），取中位数作为参考位次 {refRank}。",
+    "noAdmissionData": "缺少同省同科类的近年录取数据，未参与冲稳保分类。",
+    "excludedByRegion": "命中排除条件：院校所在地区为 {value}。",
+    "excludedByMajor": "命中排除条件：专业为 {value}。",
+    "excludedByKeyword": "命中排除条件：名称包含关键词 {value}。"
+  },
+  "ranking": {
+    "primary": "ratioProximity",
+    "bonus": { "preferredRegion": 3, "preferredMajor": 3 },
+    "perBandLimit": 6,
+    "explain": "每个档位内先按位次接近度（ratio 越接近 1 越靠前）排序，再叠加意向地区/专业加分。"
+  }
+}

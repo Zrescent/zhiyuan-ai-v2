@@ -1,0 +1,66 @@
+{
+  "version": "test-0.1",
+  "disclaimer": "志愿体检规则为演示用虚构规则，仅用于展示可解释的风险扫描过程，不代表真实录取风险。",
+  "rules": [
+    {
+      "id": "R01", "severity": "high", "title": "缺少保底志愿",
+      "when": "方案中『保』档数量为 0",
+      "message": "当前方案没有『保』档志愿，一旦冲刺与稳妥志愿都未命中，可能出现滑档。",
+      "suggest": "至少保留 1-2 个位次明显优于你的保底院校。"
+    },
+    {
+      "id": "R02", "severity": "high", "title": "冲刺档占比过高",
+      "when": "『冲』档数量 / 总数 > 0.5",
+      "message": "『冲』档占 {ratio}%，超过 50% 的演示阈值，整体风险偏高。",
+      "suggest": "按『冲 2 : 稳 3 : 保 2』的演示结构重新平衡。"
+    },
+    {
+      "id": "R03", "severity": "high", "title": "命中硬性排除条件",
+      "when": "方案院校/专业命中 exclude.regions / majors / keywords",
+      "message": "「{value}」命中了你设置的硬性排除条件，与你的意愿矛盾。",
+      "suggest": "删除该志愿，或取消对应排除条件。"
+    },
+    {
+      "id": "R04", "severity": "high", "title": "选科要求不满足",
+      "when": "方案专业 subjectReq 不包含于考生 subjects",
+      "message": "「{value}」要求 {req}，你已选 {have}，报考资格不满足。",
+      "suggest": "更换专业或院校，此类志愿无法填报。"
+    },
+    {
+      "id": "R05", "severity": "medium", "title": "重复院校或专业",
+      "when": "方案中同一 schoolId + majorId 出现多次",
+      "message": "「{value}」在方案中重复出现，浪费志愿名额。",
+      "suggest": "合并重复项，把空出的名额用于其他候选。"
+    },
+    {
+      "id": "R06", "severity": "medium", "title": "缺少近年录取参考",
+      "when": "该院校专业近 3 年无同省同科类录取数据",
+      "message": "「{value}」缺少近年录取参考，档位判断依据不足。",
+      "suggest": "手动核实招生章程，或先放入观察清单。"
+    },
+    {
+      "id": "R07", "severity": "medium", "title": "专业兴趣与意愿冲突",
+      "when": "专业兴趣权重 >= 60 且方案专业未命中任何意向专业",
+      "message": "你把专业兴趣设为高权重，但「{value}」不在你的意向专业中。",
+      "suggest": "确认是否愿意接受调剂，或替换为更匹配的专业。"
+    },
+    {
+      "id": "R08", "severity": "low", "title": "高后悔率信号",
+      "when": "在校生评价中『后悔率』> 阈值",
+      "message": "「{value}」的在校生评价中后悔率偏高（{rate}%），值得进一步了解原因。",
+      "suggest": "查看在校生评价与 AI 口碑摘要，再决定是否保留。"
+    },
+    {
+      "id": "R09", "severity": "low", "title": "招生规模变化风险",
+      "when": "专业组年度招生人数变化超过 ±30%",
+      "message": "「{value}」今年招生计划变化 {delta}人，位次参考可能失效。",
+      "suggest": "结合招生变化雷达查看具体增减的专业与人数。"
+    },
+    {
+      "id": "R10", "severity": "low", "title": "机会成本未提示",
+      "when": "存在同分数段但薪资/城市维度明显更优的替代项",
+      "message": "与「{value}」同分段存在替代方案，在 {dim} 维度差异明显。",
+      "suggest": "打开多维对比面板，确认你是否愿意放弃这些差异。"
+    }
+  ]
+}

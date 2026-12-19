@@ -1,0 +1,8 @@
+{
+  "appId": "com.workbuddy.gkzy",
+  "appName": "志愿填报助手",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

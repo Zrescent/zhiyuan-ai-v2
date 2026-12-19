@@ -1,0 +1,19 @@
+{
+  "version": "test-0.1",
+  "disclaimer": "全部薪资为虚构测试数据，含平均值、中位数、分位数与折算时薪，不构成任何收入承诺。",
+  "hourlyBasis": "月薪中位数 ÷ 174 小时（法定月计薪天数的演示口径），未计入加班费与年终奖",
+  "items": [
+    { "careerId": "C01", "buckets": [ { "label": "8K以下", "pct": 5 }, { "label": "8-12K", "pct": 34 }, { "label": "12-18K", "pct": 36 }, { "label": "18-25K", "pct": 17 }, { "label": "25K以上", "pct": 8 } ], "mean": 14.2, "median": 13, "sample": 412, "credibility": "群体调查" },
+    { "careerId": "C02", "buckets": [ { "label": "8K以下", "pct": 8 }, { "label": "8-12K", "pct": 42 }, { "label": "12-18K", "pct": 32 }, { "label": "18-25K", "pct": 13 }, { "label": "25K以上", "pct": 5 } ], "mean": 12.8, "median": 12, "sample": 356, "credibility": "群体调查" },
+    { "careerId": "C03", "buckets": [ { "label": "8K以下", "pct": 2 }, { "label": "8-12K", "pct": 9 }, { "label": "12-18K", "pct": 24 }, { "label": "18-25K", "pct": 34 }, { "label": "25K以上", "pct": 31 } ], "mean": 24.6, "median": 22, "sample": 186, "credibility": "群体调查" },
+    { "careerId": "C04", "buckets": [ { "label": "8K以下", "pct": 34 }, { "label": "8-12K", "pct": 42 }, { "label": "12-18K", "pct": 18 }, { "label": "18-25K", "pct": 5 }, { "label": "25K以上", "pct": 1 } ], "mean": 9.6, "median": 9, "sample": 289, "credibility": "群体调查" },
+    { "careerId": "C05", "buckets": [ { "label": "8K以下", "pct": 38 }, { "label": "8-12K", "pct": 22 }, { "label": "12-18K", "pct": 16 }, { "label": "18-25K", "pct": 12 }, { "label": "25K以上", "pct": 12 } ], "mean": 13.1, "median": 10, "sample": 173, "credibility": "群体调查" },
+    { "careerId": "C06", "buckets": [ { "label": "8K以下", "pct": 62 }, { "label": "8-12K", "pct": 30 }, { "label": "12-18K", "pct": 7 }, { "label": "18-25K", "pct": 1 }, { "label": "25K以上", "pct": 0 } ], "mean": 7.4, "median": 7, "sample": 341, "credibility": "群体调查" },
+    { "careerId": "C07", "buckets": [ { "label": "8K以下", "pct": 44 }, { "label": "8-12K", "pct": 40 }, { "label": "12-18K", "pct": 12 }, { "label": "18-25K", "pct": 3 }, { "label": "25K以上", "pct": 1 } ], "mean": 8.7, "median": 8, "sample": 398, "credibility": "群体调查" },
+    { "careerId": "C08", "buckets": [ { "label": "8K以下", "pct": 36 }, { "label": "8-12K", "pct": 43 }, { "label": "12-18K", "pct": 16 }, { "label": "18-25K", "pct": 4 }, { "label": "25K以上", "pct": 1 } ], "mean": 9.8, "median": 9, "sample": 267, "credibility": "群体调查" },
+    { "careerId": "C09", "buckets": [ { "label": "8K以下", "pct": 14 }, { "label": "8-12K", "pct": 21 }, { "label": "12-18K", "pct": 23 }, { "label": "18-25K", "pct": 20 }, { "label": "25K以上", "pct": 22 } ], "mean": 18.9, "median": 13, "sample": 204, "credibility": "群体调查" },
+    { "careerId": "C10", "buckets": [ { "label": "8K以下", "pct": 48 }, { "label": "8-12K", "pct": 37 }, { "label": "12-18K", "pct": 11 }, { "label": "18-25K", "pct": 3 }, { "label": "25K以上", "pct": 1 } ], "mean": 8.5, "median": 8, "sample": 231, "credibility": "群体调查" },
+    { "careerId": "C11", "buckets": [ { "label": "8K以下", "pct": 68 }, { "label": "8-12K", "pct": 23 }, { "label": "12-18K", "pct": 7 }, { "label": "18-25K", "pct": 2 }, { "label": "25K以上", "pct": 0 } ], "mean": 7.3, "median": 7, "sample": 148, "credibility": "群体调查" },
+    { "careerId": "C12", "buckets": [ { "label": "8K以下", "pct": 56 }, { "label": "8-12K", "pct": 31 }, { "label": "12-18K", "pct": 10 }, { "label": "18-25K", "pct": 2 }, { "label": "25K以上", "pct": 1 } ], "mean": 7.8, "median": 7, "sample": 192, "credibility": "群体调查" }
+  ]
+}
