@@ -1,0 +1,4 @@
+@import "tailwindcss" source(".");
+body{background:#0a1026;color:white;margin:auto;max-width:850px}
+header{display:flex;align-items:center;gap:12px;padding:calc(12px + env(safe-area-inset-top)) 14px 12px;font-size:13px;color:#cad5f2}
+header a{white-space:nowrap;color:white;padding:8px;background:#233254;border-radius:10px}

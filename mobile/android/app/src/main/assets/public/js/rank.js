@@ -4,6 +4,18 @@ document.addEventListener('click',async event=>{
  const p=JSON.parse(localStorage.getItem('gkzy.profile.v1')||'{}')
  const val=k=>document.getElementById('f-'+k)?.value??p[k]
  const year=String(val('year')||2026),cat=val('category')||'物理类',score=Number(val('score'))
+ if(!event.target.closest('[data-scans]')){
+  const panel=document.createElement('dialog')
+  panel.style.cssText='margin:auto;width:min(100%,760px);max-width:100%;height:96dvh;max-height:100%;padding:0;border:none;border-radius:16px;background:#0a1026;color:white'
+  panel.innerHTML='<div style="display:flex;justify-content:space-between;padding:10px"><button data-rank data-scans>查看历年原表与回填</button><button id="dismiss">关闭</button></div><iframe title="一分一段表" style="width:100%;border:0;height:calc(100% - 68px)"></iframe>'
+  panel.querySelector('iframe').src='tools/index.html?'+new URLSearchParams({rank:'1',cat,score:String(score)})
+  panel.querySelector('#dismiss').onclick=()=>panel.close()
+  panel.querySelector('[data-scans]').onclick=()=>panel.close()
+  panel.onclose=()=>panel.remove()
+  document.body.append(panel)
+  panel.showModal()
+  return
+ }
  const canFill=!!document.querySelector('#f-rank')&&val('province')==='河南'&&year==='2026'&&['物理类','历史类'].includes(cat)
  const initial=(['2024','2025','2026'].includes(year)?year.slice(2):'26')+(['历史类','文科'].includes(cat)?'h':'p')
  const modal=document.createElement('dialog')

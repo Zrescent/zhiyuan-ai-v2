@@ -122,7 +122,7 @@
        ['#/profile','考生档案','修改分数、位次与选科'],['#/intent','意愿分析','专业接受度、权重及排除条件'],['#/plans','院校方案',readPlans().length+' 个已保存'],
        ['zy/index.html?tab=4','志愿体检','三组模拟样例'],['explore/index.html#/cultivation','培养方案','v0.5 模拟院校资料'],['#/about','关于','数据与使用说明']
       ]:[
-       ['explore/index.html#/game','猜薪资大挑战','模拟题 · 答题后查看职业认知报告'],
+       ['tools/index.html?career','猜薪资大挑战','45 条个人投稿 · 自选行业和薪资区间'],
        ['#/cases','郑大毕业生个案','按个人自述猜年薪，非行业均薪'],
        ['zy/index.html?tab=3','职业任务体验','猜月薪、处理需求变化、复盘交付'],
        ['explore/index.html#/careers','职业资料库','模拟岗位与专业路径'],
@@ -146,7 +146,7 @@
         <div class="tools3">
           <a id="compare05" href="explore/compare/index.html"><b>⇄</b>院校对比<small>模拟 · 最多4项</small></a>
           <button data-rank><b>∿</b>一分一段<small>曲线与原表</small></button>
-          <a id="game05" href="explore/index.html#/game"><b>¥</b>猜薪资<small>模拟挑战</small></a>
+          <a id="game05" href="tools/index.html"><b>¥</b>猜薪资<small>投稿挑战</small></a>
         </div>
         <a href="#/intent" class="entry">${esc(p?.priority||'设置意愿')} · 编辑意愿<small>${esc([...(p?.schools||[]),...(p?.intendedMajors||[]),...(p?.regions||[])].join('、')||'尚未设置偏好')}</small></a>
         <div class="hero"><span>河南 · 本科批</span><h2>查找院校专业组</h2>

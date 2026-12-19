@@ -16,3 +16,7 @@ npm run dev -- --host 127.0.0.1 --port 5197
 v0.5 对比及游戏含模拟数据，位次曲线含插值，OCR 专业明细未经人工核验。仅供演示，请勿录入真实个人信息。
 
 [论坛与构建说明](RELEASE.md) 中的历史打包流程及 prepare-ocr.py 依赖旧仓库的 Git 对象。本仓库已包含生成的网页和数据，预览无需运行这两个脚本。
+
+## 原仓库组件
+
+modules/rank-visualizer 和 modules/salary-game 直接取自 Zrescent/zhiyuan-ai 的 develop 提交 bb5ed28。修改后执行 node build-tools.mjs，重新生成手机网页并同步 Android 资源。运行时无需访问 GitHub。薪资为个人投稿，部分单位经折算，不代表行业均值。
