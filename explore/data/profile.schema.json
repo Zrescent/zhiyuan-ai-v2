@@ -1,0 +1,67 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "考生档案 CandidateProfile",
+  "description": "保存在 localStorage 键 gkzy.profile.v1 中。旧版本字段全部保留，新增字段缺省时按默认值处理，保证向后兼容。",
+  "type": "object",
+  "required": ["province", "year", "category", "score", "rank", "subjects"],
+  "properties": {
+    "name": {
+      "type": "string", "maxLength": 20, "description": "姓名（选填，仅本机显示）"
+    },
+    "province": {
+      "type": "string", "enum": ["北京", "天津", "河北", "山西", "内蒙古", "辽宁", "吉林", "黑龙江", "上海", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "海南", "重庆", "四川", "贵州", "云南", "西藏", "陕西", "甘肃", "青海", "宁夏", "新疆", "其他"],
+      "description": "高考省份"
+    },
+    "year": {
+      "type": "integer", "minimum": 2000, "maximum": 2100, "description": "高考年份"
+    },
+    "category": {
+      "type": "string", "enum": ["物理类", "历史类", "理科", "文科", "综合"],
+      "description": "科类。新高考省份用物理类/历史类，传统省份用理科/文科"
+    },
+    "subjects": {
+      "type": "array", "items": { "type": "string", "enum": ["物理", "化学", "生物", "政治", "历史", "地理"] },
+      "minItems": 0, "maxItems": 3, "uniqueItems": true,
+      "description": "选科组合（新高考必选3科；传统科类可为空）"
+    },
+    "score": {
+      "type": "integer", "minimum": 0, "maximum": 750, "description": "高考分数"
+    },
+    "rank": {
+      "type": "integer", "minimum": 1, "description": "全省位次（数字越小越靠前）"
+    },
+    "regions": {
+      "type": "array", "items": { "type": "string" },
+      "description": "意向地区（院校所在省份），软偏好：命中加分不硬性过滤"
+    },
+    "intendedMajors": {
+      "type": "array", "items": { "type": "string" },
+      "description": "意向专业关键词，软偏好：命中加分"
+    },
+    "exclude": {
+      "type": "object",
+      "description": "排除条件（硬过滤）",
+      "properties": {
+        "regions":  { "type": "array", "items": { "type": "string" }, "description": "排除院校所在地区" },
+        "majors":   { "type": "array", "items": { "type": "string" }, "description": "排除专业" },
+        "keywords": { "type": "array", "items": { "type": "string" }, "description": "院校或专业名称包含任一关键词即排除" }
+      },
+      "default": { "regions": [], "majors": [], "keywords": [] }
+    },
+    "note": { "type": "string", "maxLength": 300, "description": "备注（选填）" },
+    "updatedAt": { "type": "string", "format": "date-time", "description": "最后保存时间，由应用自动写入" }
+  },
+  "example": {
+    "name": "测试考生",
+    "province": "江苏",
+    "year": 2026,
+    "category": "物理类",
+    "subjects": ["物理", "化学", "生物"],
+    "score": 586,
+    "rank": 12000,
+    "regions": ["江苏", "浙江"],
+    "intendedMajors": ["计算机", "电子信息"],
+    "exclude": { "regions": ["新疆"], "majors": [], "keywords": ["护理"] },
+    "note": "测试数据"
+  }
+}

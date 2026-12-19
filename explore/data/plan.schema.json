@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "志愿方案 Plan",
+  "description": "保存在 localStorage 键 gkzy.plans.v1 的数组中。原有字段保留，自动匹配方案额外写入 source/ref/band/reasons 字段，手动新增方案可缺省这些字段。",
+  "type": "object",
+  "required": ["id", "school", "level"],
+  "properties": {
+    "id":         { "type": "string", "description": "方案唯一 ID" },
+    "school":     { "type": "string", "description": "院校名称" },
+    "level":      { "type": "string", "enum": ["chong", "wen", "bao"], "description": "冲稳保分类" },
+    "batch":      { "type": "string", "description": "录取批次（原有字段）" },
+    "region":     { "type": "string", "description": "地区（原有字段）" },
+    "code":       { "type": "string", "description": "院校代码（原有字段）" },
+    "majors":     { "type": "string", "description": "专业（原有字段，自动匹配时为专业名称）" },
+    "scoreLine":  { "type": ["integer", "null"], "description": "参考分数（原有字段，自动匹配时为近年最低分中位数）" },
+    "rankLine":   { "type": ["integer", "null"], "description": "参考位次（原有字段，自动匹配时为近年最低位次中位数）" },
+    "note":       { "type": "string", "description": "备注（原有字段）" },
+    "createdAt":  { "type": "string", "format": "date-time" },
+    "updatedAt":  { "type": "string", "format": "date-time" },
+    "source":     { "type": "string", "enum": ["manual", "auto"], "default": "manual", "description": "来源：手动新增或自动匹配生成" },
+    "ref":        { "type": "object", "description": "自动匹配引用来源，便于追溯到数据记录", "properties": {
+      "schoolId":  { "type": "string" },
+      "majorId":   { "type": "string" },
+      "planId":    { "type": "string" },
+      "admissionIds": { "type": "array", "items": { "type": "string" } }
+    }},
+    "band":       { "type": "object", "description": "命中的档位规则快照", "properties": {
+      "key":    { "type": "string" },
+      "ratio":  { "type": "number", "description": "考生位次 / 参考位次" },
+      "explain":{ "type": "string" }
+    }},
+    "reasons":    { "type": "array", "description": "匹配理由列表（可解释追溯）", "items": {
+      "type": "object",
+      "properties": {
+        "type": { "type": "string", "description": "规则类型，对应 rules.reasonTemplates 的键" },
+        "text": { "type": "string", "description": "可读理由文本" }
+      }
+    }},
+    "profileSnapshot": { "type": "object", "description": "生成时的考生档案快照（分数/位次/省份/科类），便于回溯" }
+  },
+  "example": {
+    "id": "p_auto_xxx",
+    "school": "云海大学",
+    "level": "chong",
+    "batch": "本科批",
+    "region": "江苏省",
+    "code": "T9001",
+    "majors": "计算机类",
+    "scoreLine": 596,
+    "rankLine": 9800,
+    "note": "自动生成于虚构测试数据",
+    "source": "auto",
+    "ref": { "schoolId": "S0001", "majorId": "M001", "planId": "P0001", "admissionIds": ["A0001", "A0002", "A0003"] },
+    "band": { "key": "chong", "ratio": 1.22, "explain": "考生位次相对靠后，列为冲刺候选（演示规则）" },
+    "reasons": [
+      { "type": "provinceMatch", "text": "省份一致：江苏省。" },
+      { "type": "subjectMatch", "text": "选科满足：该计划要求 物理，考生已选 物理、化学、生物。" },
+      { "type": "refBasis", "text": "参考近 3 年录取位次（10100 / 9800 / 9500），取中位数 9800。" }
+    ],
+    "profileSnapshot": { "province": "江苏", "year": 2026, "category": "物理类", "score": 586, "rank": 12000 }
+  }
+}

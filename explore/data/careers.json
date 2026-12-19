@@ -1,0 +1,122 @@
+[
+  {
+    "id": "C01", "name": "后端开发工程师", "industry": "互联网",
+    "relatedMajors": ["M001", "M002"],
+    "entry": { "p25": 9, "median": 13, "p75": 20, "sample": 412, "credibility": "群体调查" },
+    "after3y": { "p25": 18, "median": 28, "p75": 45, "sample": 265, "credibility": "群体调查" },
+    "hourly": 72, "workload": "较高", "stability": "中", "growth": "较快",
+    "tags": ["高薪", "加班较多", "技术迭代快"],
+    "dayLife": "日常主要是需求评审、编码、联调与线上问题处理，项目上线前节奏较快。",
+    "credibility": "模拟数据", "source": "虚构测试数据，不代表真实行业水平"
+  },
+  {
+    "id": "C02", "name": "前端开发工程师", "industry": "互联网",
+    "relatedMajors": ["M001"],
+    "entry": { "p25": 8, "median": 12, "p75": 18, "sample": 356, "credibility": "群体调查" },
+    "after3y": { "p25": 16, "median": 24, "p75": 38, "sample": 208, "credibility": "群体调查" },
+    "hourly": 66, "workload": "较高", "stability": "中", "growth": "较快",
+    "tags": ["高薪", "重视作品", "技术迭代快"],
+    "dayLife": "主要负责界面与交互实现，需要和设计、产品反复对齐细节。",
+    "credibility": "模拟数据", "source": "虚构测试数据，不代表真实行业水平"
+  },
+  {
+    "id": "C03", "name": "算法工程师", "industry": "人工智能",
+    "relatedMajors": ["M001", "M002", "M012"],
+    "entry": { "p25": 15, "median": 22, "p75": 35, "sample": 186, "credibility": "群体调查" },
+    "after3y": { "p25": 30, "median": 48, "p75": 80, "sample": 96, "credibility": "群体调查" },
+    "hourly": 128, "workload": "高", "stability": "中", "growth": "很快",
+    "tags": ["高薪", "学历门槛高", "竞争激烈"],
+    "dayLife": "大量时间用于读论文、跑实验和调参，对数学与工程能力要求都高。",
+    "credibility": "模拟数据", "source": "虚构测试数据，不代表真实行业水平"
+  },
+  {
+    "id": "C04", "name": "临床医师", "industry": "医疗健康",
+    "relatedMajors": ["M003"],
+    "entry": { "p25": 6, "median": 9, "p75": 14, "sample": 289, "credibility": "群体调查" },
+    "after3y": { "p25": 12, "median": 18, "p75": 30, "sample": 174, "credibility": "群体调查" },
+    "hourly": 41, "workload": "高", "stability": "高", "growth": "平稳",
+    "tags": ["培养周期长", "稳定", "责任重大"],
+    "dayLife": "轮转、值班与病例讨论是常态，前期收入与投入不成正比。",
+    "credibility": "模拟数据", "source": "虚构测试数据，不代表真实行业水平"
+  },
+  {
+    "id": "C05", "name": "律师", "industry": "法律服务",
+    "relatedMajors": ["M004"],
+    "entry": { "p25": 6, "median": 10, "p75": 22, "sample": 173, "credibility": "群体调查" },
+    "after3y": { "p25": 14, "median": 25, "p75": 60, "sample": 88, "credibility": "群体调查" },
+    "hourly": 85, "workload": "较高", "stability": "中", "growth": "两极分化",
+    "tags": ["收入方差大", "考证压力大", "经验驱动"],
+    "dayLife": "前期以检索、写文书和跟案为主，收入随案源与资历差异极大。",
+    "credibility": "模拟数据", "source": "虚构测试数据，不代表真实行业水平"
+  },
+  {
+    "id": "C06", "name": "语文教师", "industry": "教育",
+    "relatedMajors": ["M005", "M008"],
+    "entry": { "p25": 5, "median": 7, "p75": 10, "sample": 341, "credibility": "群体调查" },
+    "after3y": { "p25": 7, "median": 10, "p75": 15, "sample": 226, "credibility": "群体调查" },
+    "hourly": 38, "workload": "中", "stability": "高", "growth": "平稳",
+    "tags": ["稳定", "寒暑假", "收入有限"],
+    "dayLife": "备课、上课与批改作业占据主要时间，情绪劳动较多。",
+    "credibility": "模拟数据", "source": "虚构测试数据，不代表真实行业水平"
+  },
+  {
+    "id": "C07", "name": "会计师", "industry": "财务服务",
+    "relatedMajors": ["M006", "M009"],
+    "entry": { "p25": 6, "median": 8, "p75": 12, "sample": 398, "credibility": "群体调查" },
+    "after3y": { "p25": 10, "median": 15, "p75": 25, "sample": 241, "credibility": "群体调查" },
+    "hourly": 46, "workload": "中", "stability": "高", "growth": "平稳",
+    "tags": ["稳定", "考证重要", "节奏规律"],
+    "dayLife": "月结、季报期间忙，其余时间相对规律，流程性强。",
+    "credibility": "模拟数据", "source": "虚构测试数据，不代表真实行业水平"
+  },
+  {
+    "id": "C08", "name": "机械工程师", "industry": "制造业",
+    "relatedMajors": ["M007"],
+    "entry": { "p25": 6, "median": 9, "p75": 13, "sample": 267, "credibility": "群体调查" },
+    "after3y": { "p25": 10, "median": 16, "p75": 26, "sample": 155, "credibility": "群体调查" },
+    "hourly": 49, "workload": "中", "stability": "较高", "growth": "平稳",
+    "tags": ["制造业", "现场经验", "稳定"],
+    "dayLife": "图纸设计、工艺验证与现场问题处理，需要到车间一线。",
+    "credibility": "模拟数据", "source": "虚构测试数据，不代表真实行业水平"
+  },
+  {
+    "id": "C09", "name": "金融分析师", "industry": "金融服务",
+    "relatedMajors": ["M009", "M006"],
+    "entry": { "p25": 8, "median": 13, "p75": 25, "sample": 204, "credibility": "群体调查" },
+    "after3y": { "p25": 18, "median": 32, "p75": 70, "sample": 112, "credibility": "群体调查" },
+    "hourly": 96, "workload": "高", "stability": "低", "growth": "两极分化",
+    "tags": ["高薪", "压力大", "周期性强"],
+    "dayLife": "跟踪行业数据、写报告与路演，市场波动时工作强度显著上升。",
+    "credibility": "模拟数据", "source": "虚构测试数据，不代表真实行业水平"
+  },
+  {
+    "id": "C10", "name": "土木工程师", "industry": "建筑工程",
+    "relatedMajors": ["M010"],
+    "entry": { "p25": 5, "median": 8, "p75": 12, "sample": 231, "credibility": "群体调查" },
+    "after3y": { "p25": 9, "median": 14, "p75": 22, "sample": 139, "credibility": "群体调查" },
+    "hourly": 44, "workload": "较高", "stability": "中", "growth": "放缓",
+    "tags": ["项目制", "需驻场", "行业调整"],
+    "dayLife": "施工现场管理与技术方案并重，项目地点随工程变动。",
+    "credibility": "模拟数据", "source": "虚构测试数据，不代表真实行业水平"
+  },
+  {
+    "id": "C11", "name": "生物研究员", "industry": "科研",
+    "relatedMajors": ["M012", "M003"],
+    "entry": { "p25": 5, "median": 7, "p75": 11, "sample": 148, "credibility": "群体调查" },
+    "after3y": { "p25": 8, "median": 12, "p75": 20, "sample": 79, "credibility": "群体调查" },
+    "hourly": 40, "workload": "中", "stability": "中", "growth": "较慢",
+    "tags": ["深造必要", "实验为主", "收入有限"],
+    "dayLife": "大部分时间在实验室，重复实验与数据记录是常态。",
+    "credibility": "模拟数据", "source": "虚构测试数据，不代表真实行业水平"
+  },
+  {
+    "id": "C12", "name": "英语翻译", "industry": "语言服务",
+    "relatedMajors": ["M011", "M005"],
+    "entry": { "p25": 5, "median": 7, "p75": 11, "sample": 192, "credibility": "群体调查" },
+    "after3y": { "p25": 8, "median": 12, "p75": 20, "sample": 103, "credibility": "群体调查" },
+    "hourly": 55, "workload": "中", "stability": "中", "growth": "平稳",
+    "tags": ["技能型", "可自由职业", "收入上限有限"],
+    "dayLife": "笔译、口译与本地化项目并行，交付时间节点明确。",
+    "credibility": "模拟数据", "source": "虚构测试数据，不代表真实行业水平"
+  }
+]

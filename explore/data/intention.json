@@ -1,0 +1,94 @@
+{
+  "version": "test-0.1",
+  "disclaimer": "本问卷与矛盾检测规则均为演示用虚构配置，不构成任何心理测量或决策结论。",
+  "sliders": [
+    { "key": "city", "label": "城市与离家距离", "hint": "越重视城市、越不想离家远，权重越高" },
+    { "key": "school", "label": "学校层次与名气", "hint": "院校优先型考生建议调高" },
+    { "key": "major", "label": "专业兴趣匹配", "hint": "专业优先型考生建议调高" },
+    { "key": "salary", "label": "就业薪资", "hint": "重视收入水平与增长空间" },
+    { "key": "stability", "label": "稳定与安全感", "hint": "重视编制、体制内、低压节奏" },
+    { "key": "cost", "label": "学费与生活成本", "hint": "对经济压力敏感的考生建议调高" }
+  ],
+  "forcedChoices": [
+    {
+      "id": "Q01", "title": "学校 vs 专业",
+      "a": { "label": "985 / 211 的冷门专业", "tag": "school" },
+      "b": { "label": "普通一本的热门专业", "tag": "major" },
+      "explain": "院校优先与专业优先的典型冲突，用于校准你的权重。"
+    },
+    {
+      "id": "Q02", "title": "高薪 vs 低压",
+      "a": { "label": "高薪但加班较多", "tag": "salary" },
+      "b": { "label": "收入一般但作息规律", "tag": "stability" },
+      "explain": "检验你对薪资与稳定之间的真实取舍。"
+    },
+    {
+      "id": "Q03", "title": "离家近 vs 去大城市",
+      "a": { "label": "离家近的普通城市", "tag": "city" },
+      "b": { "label": "机会更多但较远的大城市", "tag": "opportunity" },
+      "explain": "检验城市权重是否真的如你所说的高。"
+    },
+    {
+      "id": "Q04", "title": "稳妥保底 vs 冲刺更好",
+      "a": { "label": "稳妥录取满意的学校", "tag": "safe" },
+      "b": { "label": "冲刺更好但可能滑档", "tag": "risk" },
+      "explain": "检验你的风险偏好，用于志愿体检的档位建议。"
+    },
+    {
+      "id": "Q05", "title": "兴趣 vs 就业",
+      "a": { "label": "我真正喜欢的方向", "tag": "interest" },
+      "b": { "label": "就业面更宽的方向", "tag": "employment" },
+      "explain": "检验专业兴趣与就业导向之间的权重。"
+    },
+    {
+      "id": "Q06", "title": "深造 vs 直接就业",
+      "a": { "label": "本科后继续读研深造", "tag": "graduate" },
+      "b": { "label": "本科毕业直接工作", "tag": "work" },
+      "explain": "影响培养方案与机会成本的判断。"
+    }
+  ],
+  "contradictionRules": [
+    {
+      "id": "X01", "severity": "high", "title": "意向地区与排除地区冲突",
+      "when": "regions ∩ exclude.regions ≠ ∅",
+      "message": "你既把 {value} 列为意向地区，又把它加入排除地区，这两条偏好无法同时满足。",
+      "suggest": "确定优先级：如果确实不考虑该地区，请从意向地区中移除。"
+    },
+    {
+      "id": "X02", "severity": "high", "title": "意向专业与排除专业冲突",
+      "when": "intendedMajors ∩ exclude.majors ≠ ∅",
+      "message": "你同时关注并排除了「{value}」，硬性排除会先生效，软性意向不会命中。",
+      "suggest": "确认是『不想学』还是『想了解但不敢报』，再决定是否保留排除。"
+    },
+    {
+      "id": "X03", "severity": "medium", "title": "薪资权重与选择不一致",
+      "when": "salaryWeight >= 70 且 Q02 选择 stability",
+      "message": "你给就业薪资打了 {salaryWeight} 分，但在二选一中选择了『收入一般但作息规律』。",
+      "suggest": "如果更看重生活质量，建议下调薪资权重，避免排序结果误导。"
+    },
+    {
+      "id": "X04", "severity": "medium", "title": "稳定权重与高风险职业偏好冲突",
+      "when": "stabilityWeight >= 70 且 关注的职业中高薪高波动占比 > 50%",
+      "message": "你给稳定与安全打了 {stabilityWeight} 分，但关注的职业大多薪资方差很大。",
+      "suggest": "可以增加教师、会计师等稳定型职业的对比，再决定是否调整。"
+    },
+    {
+      "id": "X05", "severity": "medium", "title": "风险敏感却集中在冲刺档",
+      "when": "Q04 选择 safe 且 方案中『冲』占比 > 50%",
+      "message": "你在二选一中倾向稳妥，但当前方案里『冲』占 {ratio}%。",
+      "suggest": "建议提高『稳』与『保』的比例，或重新确认风险偏好。"
+    },
+    {
+      "id": "X06", "severity": "low", "title": "院校优先与专业优先同时偏高",
+      "when": "schoolWeight >= 70 且 majorWeight >= 70",
+      "message": "学校层次与专业兴趣权重都超过 70，两者在冲突时无法同时满足。",
+      "suggest": "用『院校优先 / 专业优先 / 均衡 / 风险敏感』四种模式分别看一次结果。"
+    },
+    {
+      "id": "X07", "severity": "low", "title": "选科限制未纳入意向",
+      "when": "意向专业中存在选科要求未满足的专业",
+      "message": "「{value}」需要你未选择的科目，即使喜欢也无法报考。",
+      "suggest": "从意向专业中移除，或确认是否可以调整选科（通常不可）。"
+    }
+  ]
+}
